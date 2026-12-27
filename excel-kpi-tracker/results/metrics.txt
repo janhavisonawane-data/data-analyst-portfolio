@@ -1,0 +1,8 @@
+Rows: 96 (24 months x 4 categories)
+Total revenue: Rs 112,241,020
+Total orders: 41,305
+AOV: Rs 2,717
+Return rate: 4.00%
+Months on track vs target: 8/24
+Best month: 2024-01 Rs 6,973,998
+Workbook: /home/hatch/workspace/your_files/data-analyst-portfolio-2/excel-kpi-tracker/src/../Excel_KPI_Tracker.xlsx
