@@ -1,0 +1,6 @@
+department,employees,attrition_rate,avg_salary
+Engineering,620,0.184,57039.516
+Finance,170,0.159,48005.882
+HR,130,0.185,35642.308
+Operations,364,0.223,34792.582
+Sales,516,0.213,35327.519

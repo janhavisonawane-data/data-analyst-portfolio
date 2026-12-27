@@ -1,0 +1,51 @@
+Employees: 1,800 | Attrition: 19.78% (356 left)
+
+By department:
+             employees  attrition_rate  avg_salary
+department                                        
+Engineering        620           0.184   57039.516
+Finance            170           0.159   48005.882
+HR                 130           0.185   35642.308
+Operations         364           0.223   34792.582
+Sales              516           0.213   35327.519
+
+By overtime:
+          employees  attrition_rate  avg_salary
+overtime                                       
+No             1275           0.163   43845.098
+Yes             525           0.282   44095.238
+
+By job_satisfaction:
+                  employees  attrition_rate  avg_salary
+job_satisfaction                                       
+1                       360           0.325   44231.944
+2                       359           0.256   44231.198
+3                       346           0.171   43802.023
+4                       350           0.146   43884.286
+5                       385           0.096   43467.532
+
+By gender:
+        employees  attrition_rate  avg_salary
+gender                                       
+Female        827           0.204   44589.480
+Male          973           0.192   43347.379
+
+By tenure:
+             employees  attrition_rate
+tenure_band                           
+<1y                164           0.201
+1-3y               634           0.237
+3-5y               486           0.185
+5-10y              449           0.169
+10y+                67           0.104
+
+Avg salary left vs stayed: Rs 41,475 vs Rs 44,520
+
+Logistic regression test: accuracy=0.761 precision=0.611 recall=0.122 ROC-AUC=0.693
+Top drivers:
+job_satisfaction    -0.647
+work_life_balance   -0.534
+overtime_Yes         0.328
+monthly_salary      -0.311
+distance_km          0.284
+department_HR       -0.177
