@@ -1,1 +1,27 @@
-# data-analyst-portfolio
+# Janhavi Vinod Sonawane — Data Analyst Portfolio
+
+Data Analyst skilled in **Power BI, SQL, Python, Advanced Excel and MIS reporting**, with experience in finance risk analytics and dashboard development in Mumbai, India.
+
+**Skills:** Power BI (DAX, data modelling, Power Query) · SQL (JOINs, CTEs, window functions) · Python (Pandas, NumPy, Matplotlib, Scikit-learn) · Advanced Excel (SUMIFS, XLOOKUP, PivotTables, conditional formatting) · MIS automation · EDA & KPI reporting
+
+## Projects
+
+| # | Project | Tools | Headline result |
+|---|---------|-------|-----------------|
+| 1 | [Retail Sales Dashboard](powerbi-retail-sales-dashboard/) | Power BI, DAX | Star-schema model + DAX KPIs for a 4-page dashboard; ₹4.75 crore delivered revenue, Home & Kitchen top category, Pune top city |
+| 2 | [Customer Churn Analysis & Prediction](python-customer-churn-analysis/) | Python | 800 customers, 6.25% churn, logistic regression ROC-AUC 0.785, accuracy 76.5% |
+| 3 | [E-commerce Funnel Analysis](sql-ecommerce-funnel-analysis/) | SQL | 15,000 sessions, 13.54% overall conversion, view→cart biggest drop-off, Desktop 17.69% vs Mobile 11.89% |
+| 4 | [Food Delivery Orders EDA](python-food-delivery-eda/) | Python | 10,000 orders, ₹33.8 lakh revenue, ₹349 AOV, peak hour 20:00, delivery time vs rating correlation -0.362 |
+| 5 | [HR Attrition Analysis](hr-attrition-analysis/) | Python + Power BI | 1,800 employees, 19.78% attrition, overtime 28.2% vs 16.3%, model ROC-AUC 0.693, 8 DAX measures |
+| 6 | [Excel KPI Tracker](excel-kpi-tracker/) | Advanced Excel | 24 months × 4 categories, ₹11.22 crore revenue, SUMIFS target-vs-actual with status flags and charts |
+| + | [E-commerce Sales Analysis](sql-ecommerce-sales-analysis/) | SQL | Bonus: 6,000 orders, 15 business queries with CTEs/window functions, ₹4.75 crore revenue, 3.95% return rate |
+
+Each project folder contains its own README, data, source code/SQL, and results.
+
+## Data note
+
+All datasets in this portfolio are **synthetic/sample data created for portfolio purposes**. No employer or organisation data is used.
+
+## Contact
+
+Mumbai, Maharashtra, India · janhavisonawane040@gmail.com · linkedin.com/in/janhavisonawane040
