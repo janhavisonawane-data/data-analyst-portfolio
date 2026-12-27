@@ -1,0 +1,4 @@
+segment,customers,orders,revenue,avg_order_value
+Regular,432,3087,26147667.75,8470.25
+New,222,1581,13368661.66,8455.83
+Premium,144,971,7977516.87,8215.77

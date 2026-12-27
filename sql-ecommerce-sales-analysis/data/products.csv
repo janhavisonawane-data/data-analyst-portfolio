@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_price,margin_rate
+1,Wireless Earbuds,Electronics,7055.0,0.3
+2,Smart Watch,Electronics,7783.0,0.37
+3,Bluetooth Speaker,Electronics,1209.0,0.44
+4,Laptop Stand,Electronics,6945.0,0.39
+5,Power Bank,Electronics,1501.0,0.3
+6,Sneakers,Fashion,3588.0,0.43
+7,Handbag,Fashion,5936.0,0.4
+8,T-Shirt,Fashion,4212.0,0.24
+9,Sunglasses,Fashion,5168.0,0.2
+10,Wallet,Fashion,7517.0,0.35
+11,Air Fryer,Home & Kitchen,6919.0,0.28
+12,Mixer Grinder,Home & Kitchen,8747.0,0.42
+13,Bedsheet Set,Home & Kitchen,7093.0,0.23
+14,Water Bottle,Home & Kitchen,4413.0,0.19
+15,LED Lamp,Home & Kitchen,1726.0,0.36
+16,Face Serum,Beauty,6804.0,0.44
+17,Lipstick,Beauty,3201.0,0.28
+18,Hair Dryer,Beauty,4437.0,0.23
+19,Perfume,Beauty,1516.0,0.31
+20,Sunscreen,Beauty,2350.0,0.36
+21,Yoga Mat,Sports,4159.0,0.4
+22,Dumbbell Set,Sports,6421.0,0.26
+23,Cricket Bat,Sports,7556.0,0.4
+24,Running Shoes,Sports,3731.0,0.26
+25,Gym Bag,Sports,6268.0,0.22

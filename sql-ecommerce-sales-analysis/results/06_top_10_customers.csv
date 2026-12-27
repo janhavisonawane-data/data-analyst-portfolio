@@ -1,0 +1,11 @@
+customer_id,city,segment,orders,lifetime_value
+589,Ahmedabad,New,13,180378.69
+381,Pune,New,14,143669.55
+409,Bengaluru,Regular,15,142737.22
+332,Chennai,Regular,11,142446.9
+220,Hyderabad,Regular,15,140465.45
+431,Mumbai,Regular,10,137504.71
+525,Chennai,Regular,12,136214.67
+130,Chennai,Premium,16,134707.86
+542,Hyderabad,New,16,134697.68
+520,Hyderabad,Regular,13,131637.59

@@ -1,0 +1,4 @@
+discount_band,orders,avg_revenue,profit_margin_pct
+Above 10%,1131,7525.01,32.14
+No discount,1977,9139.93,32.47
+Up to 10%,2531,8262.91,32.13

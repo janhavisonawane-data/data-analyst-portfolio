@@ -1,0 +1,801 @@
+customer_id,customer_name,city,state,gender,age,segment,signup_date
+1,Customer 0001,Ahmedabad,Gujarat,Female,52,New,2023-01-06
+2,Customer 0002,Ahmedabad,Gujarat,Male,38,New,2024-05-08
+3,Customer 0003,Hyderabad,Telangana,Female,39,Regular,2024-02-03
+4,Customer 0004,Pune,Maharashtra,Female,36,Regular,2024-04-12
+5,Customer 0005,Ahmedabad,Gujarat,Male,21,Premium,2024-06-19
+6,Customer 0006,Hyderabad,Telangana,Male,21,Regular,2024-01-27
+7,Customer 0007,Hyderabad,Telangana,Female,32,Regular,2023-11-02
+8,Customer 0008,Delhi,Delhi,Female,60,Regular,2024-08-20
+9,Customer 0009,Ahmedabad,Gujarat,Female,54,Regular,2023-07-16
+10,Customer 0010,Bengaluru,Karnataka,Male,23,New,2024-01-25
+11,Customer 0011,Jaipur,Rajasthan,Male,35,New,2023-10-12
+12,Customer 0012,Delhi,Delhi,Female,32,Regular,2023-01-16
+13,Customer 0013,Ahmedabad,Gujarat,Male,47,Regular,2023-11-20
+14,Customer 0014,Jaipur,Rajasthan,Male,58,Premium,2023-04-17
+15,Customer 0015,Bengaluru,Karnataka,Female,25,Regular,2023-09-24
+16,Customer 0016,Chennai,Tamil Nadu,Male,44,Regular,2023-09-11
+17,Customer 0017,Delhi,Delhi,Female,32,New,2024-11-04
+18,Customer 0018,Bengaluru,Karnataka,Male,37,New,2023-07-06
+19,Customer 0019,Delhi,Delhi,Male,29,Regular,2024-05-16
+20,Customer 0020,Chennai,Tamil Nadu,Female,21,New,2023-03-09
+21,Customer 0021,Pune,Maharashtra,Female,48,Regular,2023-05-22
+22,Customer 0022,Ahmedabad,Gujarat,Male,41,New,2023-05-04
+23,Customer 0023,Mumbai,Maharashtra,Male,39,Regular,2024-05-18
+24,Customer 0024,Delhi,Delhi,Male,24,Premium,2024-02-13
+25,Customer 0025,Chennai,Tamil Nadu,Female,50,Regular,2023-10-19
+26,Customer 0026,Pune,Maharashtra,Female,26,Regular,2023-08-19
+27,Customer 0027,Chennai,Tamil Nadu,Female,25,Regular,2024-02-16
+28,Customer 0028,Delhi,Delhi,Male,60,Regular,2024-02-11
+29,Customer 0029,Hyderabad,Telangana,Male,30,New,2023-01-16
+30,Customer 0030,Bengaluru,Karnataka,Female,38,Regular,2024-07-01
+31,Customer 0031,Delhi,Delhi,Female,46,New,2023-12-10
+32,Customer 0032,Pune,Maharashtra,Male,41,Regular,2023-11-28
+33,Customer 0033,Jaipur,Rajasthan,Female,41,Regular,2023-12-31
+34,Customer 0034,Delhi,Delhi,Female,33,New,2024-08-01
+35,Customer 0035,Hyderabad,Telangana,Female,30,Regular,2024-01-23
+36,Customer 0036,Chennai,Tamil Nadu,Male,23,Premium,2023-07-16
+37,Customer 0037,Chennai,Tamil Nadu,Male,58,Regular,2024-06-22
+38,Customer 0038,Hyderabad,Telangana,Male,59,Regular,2023-06-11
+39,Customer 0039,Pune,Maharashtra,Male,41,New,2023-09-17
+40,Customer 0040,Bengaluru,Karnataka,Male,59,New,2023-08-10
+41,Customer 0041,Chennai,Tamil Nadu,Female,44,Regular,2023-12-27
+42,Customer 0042,Jaipur,Rajasthan,Male,25,Regular,2023-04-26
+43,Customer 0043,Delhi,Delhi,Female,59,New,2024-11-25
+44,Customer 0044,Mumbai,Maharashtra,Male,54,New,2024-09-15
+45,Customer 0045,Mumbai,Maharashtra,Male,38,New,2023-08-10
+46,Customer 0046,Delhi,Delhi,Male,35,Regular,2023-09-19
+47,Customer 0047,Chennai,Tamil Nadu,Male,34,New,2023-07-03
+48,Customer 0048,Jaipur,Rajasthan,Female,19,New,2023-03-27
+49,Customer 0049,Jaipur,Rajasthan,Female,50,Premium,2023-05-06
+50,Customer 0050,Chennai,Tamil Nadu,Male,19,Regular,2023-05-18
+51,Customer 0051,Jaipur,Rajasthan,Male,31,Regular,2024-11-11
+52,Customer 0052,Bengaluru,Karnataka,Female,58,Regular,2023-01-10
+53,Customer 0053,Delhi,Delhi,Female,18,Regular,2024-04-19
+54,Customer 0054,Delhi,Delhi,Male,57,Premium,2024-04-30
+55,Customer 0055,Bengaluru,Karnataka,Female,55,Premium,2024-07-16
+56,Customer 0056,Mumbai,Maharashtra,Male,53,Regular,2023-04-02
+57,Customer 0057,Hyderabad,Telangana,Male,21,Regular,2023-10-06
+58,Customer 0058,Pune,Maharashtra,Female,39,New,2024-04-09
+59,Customer 0059,Hyderabad,Telangana,Female,59,Regular,2024-10-09
+60,Customer 0060,Hyderabad,Telangana,Male,24,Regular,2024-03-19
+61,Customer 0061,Chennai,Tamil Nadu,Female,50,New,2023-10-21
+62,Customer 0062,Pune,Maharashtra,Male,25,New,2024-10-15
+63,Customer 0063,Bengaluru,Karnataka,Female,45,Regular,2024-07-03
+64,Customer 0064,Chennai,Tamil Nadu,Female,30,New,2024-08-03
+65,Customer 0065,Bengaluru,Karnataka,Female,32,Premium,2024-01-07
+66,Customer 0066,Jaipur,Rajasthan,Male,50,Regular,2024-02-27
+67,Customer 0067,Mumbai,Maharashtra,Female,57,Premium,2023-10-26
+68,Customer 0068,Jaipur,Rajasthan,Male,29,Regular,2023-11-14
+69,Customer 0069,Delhi,Delhi,Female,60,New,2024-06-06
+70,Customer 0070,Jaipur,Rajasthan,Female,55,Premium,2023-02-16
+71,Customer 0071,Delhi,Delhi,Female,26,Regular,2024-07-31
+72,Customer 0072,Jaipur,Rajasthan,Female,57,Regular,2024-10-06
+73,Customer 0073,Pune,Maharashtra,Female,42,Regular,2023-04-18
+74,Customer 0074,Hyderabad,Telangana,Female,48,Regular,2023-02-08
+75,Customer 0075,Ahmedabad,Gujarat,Female,36,Premium,2024-02-18
+76,Customer 0076,Ahmedabad,Gujarat,Female,53,Regular,2023-08-11
+77,Customer 0077,Chennai,Tamil Nadu,Male,52,Regular,2024-08-18
+78,Customer 0078,Bengaluru,Karnataka,Female,56,Regular,2023-06-15
+79,Customer 0079,Chennai,Tamil Nadu,Male,58,Regular,2023-10-19
+80,Customer 0080,Mumbai,Maharashtra,Female,57,Regular,2024-01-02
+81,Customer 0081,Mumbai,Maharashtra,Male,22,New,2023-02-06
+82,Customer 0082,Chennai,Tamil Nadu,Female,53,New,2024-08-13
+83,Customer 0083,Pune,Maharashtra,Male,31,New,2024-07-15
+84,Customer 0084,Chennai,Tamil Nadu,Male,44,Regular,2024-06-29
+85,Customer 0085,Ahmedabad,Gujarat,Male,31,New,2023-12-26
+86,Customer 0086,Ahmedabad,Gujarat,Female,51,Premium,2023-09-27
+87,Customer 0087,Pune,Maharashtra,Female,20,Regular,2023-04-08
+88,Customer 0088,Pune,Maharashtra,Female,43,Regular,2023-06-12
+89,Customer 0089,Hyderabad,Telangana,Female,49,Regular,2023-08-18
+90,Customer 0090,Pune,Maharashtra,Male,28,New,2023-07-27
+91,Customer 0091,Chennai,Tamil Nadu,Male,54,Regular,2023-12-03
+92,Customer 0092,Bengaluru,Karnataka,Male,59,Premium,2024-08-16
+93,Customer 0093,Pune,Maharashtra,Male,41,Premium,2024-01-08
+94,Customer 0094,Mumbai,Maharashtra,Female,25,Regular,2024-05-29
+95,Customer 0095,Hyderabad,Telangana,Male,39,Regular,2024-08-25
+96,Customer 0096,Jaipur,Rajasthan,Male,45,Premium,2023-03-08
+97,Customer 0097,Hyderabad,Telangana,Female,40,Regular,2024-10-17
+98,Customer 0098,Jaipur,Rajasthan,Male,25,Premium,2024-07-14
+99,Customer 0099,Bengaluru,Karnataka,Male,60,New,2024-07-10
+100,Customer 0100,Mumbai,Maharashtra,Female,49,Regular,2024-02-18
+101,Customer 0101,Hyderabad,Telangana,Male,25,Premium,2023-04-30
+102,Customer 0102,Mumbai,Maharashtra,Male,38,Regular,2023-11-23
+103,Customer 0103,Chennai,Tamil Nadu,Male,57,Regular,2024-07-13
+104,Customer 0104,Pune,Maharashtra,Male,23,Regular,2024-10-13
+105,Customer 0105,Ahmedabad,Gujarat,Female,49,Premium,2023-03-03
+106,Customer 0106,Chennai,Tamil Nadu,Female,57,Premium,2024-06-26
+107,Customer 0107,Chennai,Tamil Nadu,Female,49,New,2024-09-20
+108,Customer 0108,Chennai,Tamil Nadu,Female,52,Regular,2023-09-12
+109,Customer 0109,Delhi,Delhi,Female,59,New,2023-04-14
+110,Customer 0110,Hyderabad,Telangana,Female,49,Premium,2023-09-26
+111,Customer 0111,Pune,Maharashtra,Male,58,New,2024-10-17
+112,Customer 0112,Hyderabad,Telangana,Female,24,New,2023-09-21
+113,Customer 0113,Mumbai,Maharashtra,Male,54,Regular,2024-10-27
+114,Customer 0114,Delhi,Delhi,Male,55,Regular,2024-03-21
+115,Customer 0115,Bengaluru,Karnataka,Male,19,Regular,2024-04-25
+116,Customer 0116,Mumbai,Maharashtra,Female,49,Regular,2024-07-31
+117,Customer 0117,Jaipur,Rajasthan,Female,31,Regular,2023-11-06
+118,Customer 0118,Hyderabad,Telangana,Male,49,Regular,2024-06-30
+119,Customer 0119,Bengaluru,Karnataka,Male,19,Regular,2024-09-07
+120,Customer 0120,Ahmedabad,Gujarat,Male,19,New,2023-03-16
+121,Customer 0121,Mumbai,Maharashtra,Male,23,Regular,2024-03-31
+122,Customer 0122,Chennai,Tamil Nadu,Male,55,Regular,2023-01-21
+123,Customer 0123,Bengaluru,Karnataka,Female,54,Regular,2024-06-27
+124,Customer 0124,Mumbai,Maharashtra,Male,30,Regular,2024-04-04
+125,Customer 0125,Mumbai,Maharashtra,Female,24,Premium,2023-02-06
+126,Customer 0126,Jaipur,Rajasthan,Male,59,New,2023-06-16
+127,Customer 0127,Pune,Maharashtra,Female,46,New,2024-07-14
+128,Customer 0128,Mumbai,Maharashtra,Male,54,New,2024-05-03
+129,Customer 0129,Bengaluru,Karnataka,Female,37,Regular,2023-05-22
+130,Customer 0130,Chennai,Tamil Nadu,Male,41,Premium,2024-06-05
+131,Customer 0131,Mumbai,Maharashtra,Male,37,Premium,2023-04-19
+132,Customer 0132,Mumbai,Maharashtra,Female,18,Premium,2023-07-09
+133,Customer 0133,Hyderabad,Telangana,Male,50,Regular,2024-03-04
+134,Customer 0134,Mumbai,Maharashtra,Male,18,New,2023-01-30
+135,Customer 0135,Bengaluru,Karnataka,Male,35,Regular,2023-05-02
+136,Customer 0136,Ahmedabad,Gujarat,Female,34,Regular,2024-11-17
+137,Customer 0137,Hyderabad,Telangana,Male,28,Premium,2024-03-21
+138,Customer 0138,Bengaluru,Karnataka,Female,28,Regular,2024-10-24
+139,Customer 0139,Bengaluru,Karnataka,Male,41,Premium,2024-05-04
+140,Customer 0140,Bengaluru,Karnataka,Male,24,Regular,2023-04-14
+141,Customer 0141,Chennai,Tamil Nadu,Female,57,Regular,2023-11-28
+142,Customer 0142,Jaipur,Rajasthan,Female,58,Regular,2023-07-14
+143,Customer 0143,Hyderabad,Telangana,Female,51,Premium,2024-03-03
+144,Customer 0144,Jaipur,Rajasthan,Female,24,Regular,2023-10-14
+145,Customer 0145,Jaipur,Rajasthan,Male,43,Regular,2023-08-10
+146,Customer 0146,Delhi,Delhi,Female,38,Regular,2023-11-28
+147,Customer 0147,Mumbai,Maharashtra,Male,33,Premium,2024-02-01
+148,Customer 0148,Hyderabad,Telangana,Male,43,Regular,2024-04-01
+149,Customer 0149,Pune,Maharashtra,Male,32,Regular,2024-01-20
+150,Customer 0150,Hyderabad,Telangana,Male,40,Regular,2023-09-10
+151,Customer 0151,Ahmedabad,Gujarat,Male,42,New,2024-09-12
+152,Customer 0152,Ahmedabad,Gujarat,Male,49,New,2023-12-31
+153,Customer 0153,Pune,Maharashtra,Female,40,Regular,2024-08-09
+154,Customer 0154,Mumbai,Maharashtra,Female,20,New,2023-02-20
+155,Customer 0155,Ahmedabad,Gujarat,Female,21,Regular,2023-07-16
+156,Customer 0156,Bengaluru,Karnataka,Female,49,Premium,2023-08-08
+157,Customer 0157,Jaipur,Rajasthan,Female,36,New,2024-08-02
+158,Customer 0158,Bengaluru,Karnataka,Female,48,Premium,2023-04-18
+159,Customer 0159,Chennai,Tamil Nadu,Female,39,New,2023-09-13
+160,Customer 0160,Mumbai,Maharashtra,Male,37,Regular,2024-06-24
+161,Customer 0161,Ahmedabad,Gujarat,Male,24,Regular,2024-05-08
+162,Customer 0162,Jaipur,Rajasthan,Male,32,Regular,2023-01-08
+163,Customer 0163,Ahmedabad,Gujarat,Male,38,Regular,2023-04-25
+164,Customer 0164,Bengaluru,Karnataka,Male,57,Premium,2024-11-23
+165,Customer 0165,Pune,Maharashtra,Male,52,Regular,2024-11-24
+166,Customer 0166,Hyderabad,Telangana,Female,54,Regular,2023-10-02
+167,Customer 0167,Ahmedabad,Gujarat,Male,19,Regular,2023-10-31
+168,Customer 0168,Jaipur,Rajasthan,Female,31,New,2023-05-07
+169,Customer 0169,Jaipur,Rajasthan,Female,45,Regular,2023-06-12
+170,Customer 0170,Pune,Maharashtra,Female,60,Regular,2024-02-15
+171,Customer 0171,Mumbai,Maharashtra,Female,29,New,2023-06-20
+172,Customer 0172,Ahmedabad,Gujarat,Male,41,Premium,2024-03-30
+173,Customer 0173,Ahmedabad,Gujarat,Male,44,Regular,2023-02-10
+174,Customer 0174,Chennai,Tamil Nadu,Male,55,New,2023-08-25
+175,Customer 0175,Delhi,Delhi,Female,40,New,2024-06-22
+176,Customer 0176,Delhi,Delhi,Male,36,Premium,2024-09-28
+177,Customer 0177,Mumbai,Maharashtra,Male,34,Regular,2023-08-27
+178,Customer 0178,Ahmedabad,Gujarat,Male,40,Regular,2023-03-15
+179,Customer 0179,Jaipur,Rajasthan,Male,45,Regular,2024-03-17
+180,Customer 0180,Mumbai,Maharashtra,Female,31,Regular,2023-05-15
+181,Customer 0181,Hyderabad,Telangana,Male,47,Regular,2023-11-10
+182,Customer 0182,Pune,Maharashtra,Male,42,Regular,2023-01-06
+183,Customer 0183,Pune,Maharashtra,Male,40,New,2024-03-19
+184,Customer 0184,Ahmedabad,Gujarat,Male,55,New,2023-12-01
+185,Customer 0185,Chennai,Tamil Nadu,Male,40,New,2024-05-19
+186,Customer 0186,Hyderabad,Telangana,Male,37,Regular,2024-08-29
+187,Customer 0187,Hyderabad,Telangana,Male,52,Premium,2023-11-05
+188,Customer 0188,Jaipur,Rajasthan,Male,35,New,2024-11-09
+189,Customer 0189,Pune,Maharashtra,Female,53,Premium,2024-05-28
+190,Customer 0190,Chennai,Tamil Nadu,Female,18,Regular,2023-03-28
+191,Customer 0191,Hyderabad,Telangana,Male,59,New,2023-12-09
+192,Customer 0192,Ahmedabad,Gujarat,Female,31,Regular,2024-11-15
+193,Customer 0193,Mumbai,Maharashtra,Male,45,Premium,2023-03-01
+194,Customer 0194,Hyderabad,Telangana,Male,29,New,2024-10-09
+195,Customer 0195,Pune,Maharashtra,Female,20,Regular,2023-09-18
+196,Customer 0196,Delhi,Delhi,Female,58,Premium,2024-04-17
+197,Customer 0197,Chennai,Tamil Nadu,Male,18,Premium,2024-08-28
+198,Customer 0198,Bengaluru,Karnataka,Male,34,Regular,2023-02-04
+199,Customer 0199,Mumbai,Maharashtra,Male,28,Regular,2024-08-23
+200,Customer 0200,Jaipur,Rajasthan,Male,29,Regular,2024-04-19
+201,Customer 0201,Ahmedabad,Gujarat,Female,48,Premium,2024-09-18
+202,Customer 0202,Delhi,Delhi,Female,35,Regular,2024-08-19
+203,Customer 0203,Ahmedabad,Gujarat,Male,56,Premium,2023-07-29
+204,Customer 0204,Bengaluru,Karnataka,Female,22,New,2023-07-12
+205,Customer 0205,Ahmedabad,Gujarat,Female,47,Regular,2023-03-01
+206,Customer 0206,Bengaluru,Karnataka,Male,36,New,2024-07-19
+207,Customer 0207,Chennai,Tamil Nadu,Female,51,Regular,2023-10-13
+208,Customer 0208,Mumbai,Maharashtra,Male,26,Premium,2024-11-29
+209,Customer 0209,Chennai,Tamil Nadu,Male,20,New,2023-10-02
+210,Customer 0210,Pune,Maharashtra,Female,32,Regular,2023-04-05
+211,Customer 0211,Mumbai,Maharashtra,Female,33,Regular,2023-05-22
+212,Customer 0212,Delhi,Delhi,Female,59,Regular,2024-03-20
+213,Customer 0213,Bengaluru,Karnataka,Female,56,New,2024-11-02
+214,Customer 0214,Hyderabad,Telangana,Male,60,New,2023-07-19
+215,Customer 0215,Bengaluru,Karnataka,Female,42,New,2023-08-16
+216,Customer 0216,Delhi,Delhi,Male,60,Premium,2024-06-03
+217,Customer 0217,Hyderabad,Telangana,Male,19,Regular,2023-07-29
+218,Customer 0218,Delhi,Delhi,Female,25,New,2023-04-19
+219,Customer 0219,Mumbai,Maharashtra,Female,20,New,2024-01-29
+220,Customer 0220,Hyderabad,Telangana,Male,45,Regular,2023-11-03
+221,Customer 0221,Jaipur,Rajasthan,Male,43,New,2024-04-17
+222,Customer 0222,Chennai,Tamil Nadu,Male,29,Regular,2024-07-05
+223,Customer 0223,Pune,Maharashtra,Male,31,Premium,2023-03-13
+224,Customer 0224,Delhi,Delhi,Male,51,Regular,2023-12-25
+225,Customer 0225,Pune,Maharashtra,Female,58,Regular,2024-11-02
+226,Customer 0226,Delhi,Delhi,Female,20,Regular,2023-06-22
+227,Customer 0227,Jaipur,Rajasthan,Female,29,Regular,2023-12-28
+228,Customer 0228,Mumbai,Maharashtra,Female,54,Regular,2023-03-20
+229,Customer 0229,Ahmedabad,Gujarat,Female,56,Regular,2024-05-03
+230,Customer 0230,Jaipur,Rajasthan,Female,39,Regular,2023-10-03
+231,Customer 0231,Pune,Maharashtra,Female,30,New,2023-03-20
+232,Customer 0232,Pune,Maharashtra,Female,22,Regular,2023-12-22
+233,Customer 0233,Mumbai,Maharashtra,Female,35,New,2023-10-29
+234,Customer 0234,Bengaluru,Karnataka,Male,40,Regular,2023-07-02
+235,Customer 0235,Hyderabad,Telangana,Female,57,Premium,2023-12-02
+236,Customer 0236,Delhi,Delhi,Female,49,New,2023-08-20
+237,Customer 0237,Bengaluru,Karnataka,Female,39,Premium,2023-11-19
+238,Customer 0238,Pune,Maharashtra,Female,43,Regular,2023-02-03
+239,Customer 0239,Mumbai,Maharashtra,Male,21,Regular,2023-01-07
+240,Customer 0240,Ahmedabad,Gujarat,Female,24,Premium,2023-03-19
+241,Customer 0241,Bengaluru,Karnataka,Female,21,Premium,2024-02-03
+242,Customer 0242,Chennai,Tamil Nadu,Male,39,New,2023-01-04
+243,Customer 0243,Hyderabad,Telangana,Male,37,New,2023-04-24
+244,Customer 0244,Jaipur,Rajasthan,Male,30,New,2023-06-27
+245,Customer 0245,Hyderabad,Telangana,Female,59,New,2024-02-27
+246,Customer 0246,Mumbai,Maharashtra,Female,49,Regular,2024-07-23
+247,Customer 0247,Hyderabad,Telangana,Male,22,Regular,2024-02-25
+248,Customer 0248,Hyderabad,Telangana,Female,45,Regular,2023-08-11
+249,Customer 0249,Ahmedabad,Gujarat,Female,49,Regular,2023-08-31
+250,Customer 0250,Chennai,Tamil Nadu,Female,46,Premium,2024-05-22
+251,Customer 0251,Delhi,Delhi,Male,53,New,2023-08-11
+252,Customer 0252,Pune,Maharashtra,Male,28,Regular,2023-03-30
+253,Customer 0253,Chennai,Tamil Nadu,Male,20,Regular,2023-05-02
+254,Customer 0254,Mumbai,Maharashtra,Male,29,Regular,2023-01-03
+255,Customer 0255,Hyderabad,Telangana,Male,42,Regular,2024-02-14
+256,Customer 0256,Hyderabad,Telangana,Male,21,Regular,2024-09-08
+257,Customer 0257,Pune,Maharashtra,Male,25,Regular,2023-07-11
+258,Customer 0258,Bengaluru,Karnataka,Male,23,Premium,2023-07-26
+259,Customer 0259,Jaipur,Rajasthan,Male,26,Premium,2023-01-13
+260,Customer 0260,Pune,Maharashtra,Female,54,Regular,2024-09-03
+261,Customer 0261,Hyderabad,Telangana,Male,25,Regular,2024-01-23
+262,Customer 0262,Ahmedabad,Gujarat,Male,40,Premium,2024-05-23
+263,Customer 0263,Delhi,Delhi,Male,48,Regular,2024-11-19
+264,Customer 0264,Jaipur,Rajasthan,Male,58,New,2023-01-09
+265,Customer 0265,Delhi,Delhi,Male,36,Regular,2023-10-13
+266,Customer 0266,Ahmedabad,Gujarat,Male,46,Premium,2023-10-04
+267,Customer 0267,Bengaluru,Karnataka,Female,33,Regular,2024-11-04
+268,Customer 0268,Chennai,Tamil Nadu,Female,57,New,2024-08-24
+269,Customer 0269,Pune,Maharashtra,Female,32,Premium,2023-11-25
+270,Customer 0270,Chennai,Tamil Nadu,Male,45,Regular,2023-09-23
+271,Customer 0271,Mumbai,Maharashtra,Male,46,New,2024-05-26
+272,Customer 0272,Jaipur,Rajasthan,Male,37,New,2023-03-15
+273,Customer 0273,Chennai,Tamil Nadu,Male,55,Regular,2024-07-12
+274,Customer 0274,Mumbai,Maharashtra,Female,36,Regular,2024-06-04
+275,Customer 0275,Pune,Maharashtra,Male,60,Premium,2023-09-22
+276,Customer 0276,Jaipur,Rajasthan,Male,45,Regular,2023-10-04
+277,Customer 0277,Delhi,Delhi,Male,42,Regular,2024-02-11
+278,Customer 0278,Mumbai,Maharashtra,Male,42,Regular,2024-10-16
+279,Customer 0279,Mumbai,Maharashtra,Female,32,Regular,2023-09-22
+280,Customer 0280,Ahmedabad,Gujarat,Female,32,Premium,2023-04-25
+281,Customer 0281,Mumbai,Maharashtra,Female,19,Regular,2024-10-30
+282,Customer 0282,Pune,Maharashtra,Female,38,New,2024-06-11
+283,Customer 0283,Delhi,Delhi,Female,38,Regular,2023-05-22
+284,Customer 0284,Bengaluru,Karnataka,Male,20,Regular,2023-11-24
+285,Customer 0285,Pune,Maharashtra,Female,18,New,2023-12-04
+286,Customer 0286,Pune,Maharashtra,Male,46,Regular,2023-12-13
+287,Customer 0287,Pune,Maharashtra,Female,23,New,2023-07-26
+288,Customer 0288,Delhi,Delhi,Male,51,New,2024-09-23
+289,Customer 0289,Hyderabad,Telangana,Male,33,Regular,2024-10-29
+290,Customer 0290,Bengaluru,Karnataka,Female,58,Premium,2023-08-02
+291,Customer 0291,Bengaluru,Karnataka,Female,53,Premium,2024-08-15
+292,Customer 0292,Bengaluru,Karnataka,Male,40,Regular,2023-04-26
+293,Customer 0293,Bengaluru,Karnataka,Female,22,Premium,2024-08-19
+294,Customer 0294,Hyderabad,Telangana,Male,49,Regular,2023-07-27
+295,Customer 0295,Ahmedabad,Gujarat,Female,22,New,2024-06-16
+296,Customer 0296,Mumbai,Maharashtra,Female,43,Regular,2024-10-21
+297,Customer 0297,Pune,Maharashtra,Male,49,Regular,2023-03-12
+298,Customer 0298,Pune,Maharashtra,Male,44,Regular,2023-05-06
+299,Customer 0299,Mumbai,Maharashtra,Female,25,Premium,2023-06-21
+300,Customer 0300,Pune,Maharashtra,Male,42,Regular,2024-09-04
+301,Customer 0301,Hyderabad,Telangana,Male,48,Regular,2023-06-23
+302,Customer 0302,Delhi,Delhi,Female,19,New,2024-10-20
+303,Customer 0303,Mumbai,Maharashtra,Male,32,Regular,2023-12-29
+304,Customer 0304,Bengaluru,Karnataka,Male,34,Regular,2024-01-11
+305,Customer 0305,Delhi,Delhi,Female,33,New,2023-03-29
+306,Customer 0306,Mumbai,Maharashtra,Female,53,Regular,2024-10-29
+307,Customer 0307,Delhi,Delhi,Male,59,Regular,2023-05-26
+308,Customer 0308,Ahmedabad,Gujarat,Female,34,New,2023-03-25
+309,Customer 0309,Mumbai,Maharashtra,Female,57,Regular,2024-03-01
+310,Customer 0310,Jaipur,Rajasthan,Female,40,Regular,2024-01-08
+311,Customer 0311,Ahmedabad,Gujarat,Male,24,Premium,2024-07-26
+312,Customer 0312,Delhi,Delhi,Female,54,New,2023-04-18
+313,Customer 0313,Chennai,Tamil Nadu,Female,42,Regular,2023-02-05
+314,Customer 0314,Mumbai,Maharashtra,Male,46,New,2024-03-11
+315,Customer 0315,Chennai,Tamil Nadu,Male,53,New,2023-05-29
+316,Customer 0316,Hyderabad,Telangana,Female,30,Regular,2024-03-23
+317,Customer 0317,Hyderabad,Telangana,Male,30,Regular,2023-07-16
+318,Customer 0318,Bengaluru,Karnataka,Female,52,Regular,2023-04-01
+319,Customer 0319,Ahmedabad,Gujarat,Male,39,New,2023-10-03
+320,Customer 0320,Chennai,Tamil Nadu,Female,35,Regular,2024-05-23
+321,Customer 0321,Delhi,Delhi,Male,46,Regular,2024-02-24
+322,Customer 0322,Hyderabad,Telangana,Male,40,Regular,2023-08-28
+323,Customer 0323,Mumbai,Maharashtra,Male,60,Regular,2024-08-15
+324,Customer 0324,Jaipur,Rajasthan,Female,30,Premium,2024-09-16
+325,Customer 0325,Delhi,Delhi,Male,37,Premium,2024-01-07
+326,Customer 0326,Pune,Maharashtra,Female,33,Regular,2024-10-25
+327,Customer 0327,Chennai,Tamil Nadu,Male,34,Premium,2023-10-10
+328,Customer 0328,Pune,Maharashtra,Male,43,New,2023-12-23
+329,Customer 0329,Delhi,Delhi,Female,26,Regular,2024-03-28
+330,Customer 0330,Chennai,Tamil Nadu,Female,37,Regular,2023-11-05
+331,Customer 0331,Ahmedabad,Gujarat,Female,31,Premium,2024-04-12
+332,Customer 0332,Chennai,Tamil Nadu,Male,31,Regular,2023-01-14
+333,Customer 0333,Ahmedabad,Gujarat,Female,24,New,2024-06-28
+334,Customer 0334,Ahmedabad,Gujarat,Female,57,Regular,2024-04-12
+335,Customer 0335,Ahmedabad,Gujarat,Female,50,Regular,2023-04-08
+336,Customer 0336,Delhi,Delhi,Male,57,Regular,2024-09-29
+337,Customer 0337,Jaipur,Rajasthan,Male,41,New,2024-05-05
+338,Customer 0338,Hyderabad,Telangana,Male,50,Premium,2023-06-28
+339,Customer 0339,Mumbai,Maharashtra,Female,48,Regular,2024-11-14
+340,Customer 0340,Bengaluru,Karnataka,Male,41,Regular,2023-01-17
+341,Customer 0341,Chennai,Tamil Nadu,Male,59,Regular,2024-03-03
+342,Customer 0342,Pune,Maharashtra,Male,54,Regular,2024-08-20
+343,Customer 0343,Ahmedabad,Gujarat,Male,48,Premium,2023-12-09
+344,Customer 0344,Ahmedabad,Gujarat,Female,52,New,2023-06-20
+345,Customer 0345,Jaipur,Rajasthan,Male,31,New,2024-08-13
+346,Customer 0346,Mumbai,Maharashtra,Male,60,New,2024-06-19
+347,Customer 0347,Mumbai,Maharashtra,Female,44,Regular,2023-11-16
+348,Customer 0348,Hyderabad,Telangana,Male,45,Regular,2023-07-22
+349,Customer 0349,Bengaluru,Karnataka,Male,33,Regular,2023-10-14
+350,Customer 0350,Chennai,Tamil Nadu,Male,30,Regular,2024-08-25
+351,Customer 0351,Delhi,Delhi,Female,19,New,2023-08-24
+352,Customer 0352,Pune,Maharashtra,Male,28,New,2023-04-07
+353,Customer 0353,Hyderabad,Telangana,Female,22,New,2023-10-01
+354,Customer 0354,Delhi,Delhi,Female,58,Regular,2023-04-18
+355,Customer 0355,Bengaluru,Karnataka,Male,55,New,2024-10-15
+356,Customer 0356,Chennai,Tamil Nadu,Female,58,New,2023-04-07
+357,Customer 0357,Pune,Maharashtra,Female,38,Premium,2024-09-11
+358,Customer 0358,Bengaluru,Karnataka,Female,48,Regular,2024-08-05
+359,Customer 0359,Pune,Maharashtra,Female,39,Regular,2024-01-22
+360,Customer 0360,Delhi,Delhi,Male,52,New,2024-04-01
+361,Customer 0361,Mumbai,Maharashtra,Male,19,Regular,2023-12-28
+362,Customer 0362,Chennai,Tamil Nadu,Male,23,Regular,2024-11-14
+363,Customer 0363,Delhi,Delhi,Female,25,Regular,2023-10-25
+364,Customer 0364,Delhi,Delhi,Male,50,New,2023-09-05
+365,Customer 0365,Chennai,Tamil Nadu,Male,56,Regular,2024-07-28
+366,Customer 0366,Bengaluru,Karnataka,Female,28,New,2024-06-08
+367,Customer 0367,Pune,Maharashtra,Female,27,Regular,2024-09-17
+368,Customer 0368,Hyderabad,Telangana,Male,57,Regular,2023-03-09
+369,Customer 0369,Delhi,Delhi,Male,30,Regular,2023-02-17
+370,Customer 0370,Pune,Maharashtra,Female,21,New,2023-11-02
+371,Customer 0371,Mumbai,Maharashtra,Female,32,New,2024-04-01
+372,Customer 0372,Delhi,Delhi,Female,19,New,2023-04-13
+373,Customer 0373,Delhi,Delhi,Male,41,New,2024-01-13
+374,Customer 0374,Mumbai,Maharashtra,Female,36,Premium,2023-10-04
+375,Customer 0375,Hyderabad,Telangana,Female,32,Regular,2024-06-10
+376,Customer 0376,Hyderabad,Telangana,Male,48,Regular,2023-11-22
+377,Customer 0377,Bengaluru,Karnataka,Female,44,New,2023-05-26
+378,Customer 0378,Jaipur,Rajasthan,Female,50,Regular,2023-03-02
+379,Customer 0379,Pune,Maharashtra,Female,19,Regular,2024-07-30
+380,Customer 0380,Chennai,Tamil Nadu,Male,54,Premium,2023-04-07
+381,Customer 0381,Pune,Maharashtra,Female,57,New,2023-10-03
+382,Customer 0382,Jaipur,Rajasthan,Male,59,Regular,2024-09-03
+383,Customer 0383,Hyderabad,Telangana,Female,38,Regular,2024-04-04
+384,Customer 0384,Delhi,Delhi,Male,18,Premium,2024-02-01
+385,Customer 0385,Bengaluru,Karnataka,Male,33,Regular,2024-05-12
+386,Customer 0386,Hyderabad,Telangana,Female,58,Regular,2024-02-26
+387,Customer 0387,Hyderabad,Telangana,Female,30,New,2023-10-21
+388,Customer 0388,Mumbai,Maharashtra,Male,32,Regular,2024-01-28
+389,Customer 0389,Ahmedabad,Gujarat,Female,23,Regular,2024-01-01
+390,Customer 0390,Bengaluru,Karnataka,Male,45,Regular,2024-04-18
+391,Customer 0391,Delhi,Delhi,Female,18,New,2023-05-29
+392,Customer 0392,Ahmedabad,Gujarat,Male,51,New,2023-05-01
+393,Customer 0393,Mumbai,Maharashtra,Female,53,New,2023-11-30
+394,Customer 0394,Bengaluru,Karnataka,Female,32,Premium,2023-05-31
+395,Customer 0395,Bengaluru,Karnataka,Female,30,Regular,2024-04-20
+396,Customer 0396,Jaipur,Rajasthan,Female,35,Regular,2023-05-25
+397,Customer 0397,Hyderabad,Telangana,Female,21,New,2023-04-05
+398,Customer 0398,Pune,Maharashtra,Female,32,Regular,2023-09-10
+399,Customer 0399,Hyderabad,Telangana,Female,32,Premium,2023-07-05
+400,Customer 0400,Bengaluru,Karnataka,Female,52,New,2024-09-13
+401,Customer 0401,Chennai,Tamil Nadu,Female,50,Regular,2023-03-17
+402,Customer 0402,Bengaluru,Karnataka,Male,35,New,2023-03-27
+403,Customer 0403,Jaipur,Rajasthan,Male,22,Regular,2024-07-27
+404,Customer 0404,Pune,Maharashtra,Male,37,Regular,2023-01-31
+405,Customer 0405,Mumbai,Maharashtra,Female,38,Premium,2024-10-26
+406,Customer 0406,Jaipur,Rajasthan,Male,57,New,2023-04-30
+407,Customer 0407,Delhi,Delhi,Female,40,New,2023-12-12
+408,Customer 0408,Jaipur,Rajasthan,Female,52,Premium,2023-10-06
+409,Customer 0409,Bengaluru,Karnataka,Female,46,Regular,2023-08-13
+410,Customer 0410,Jaipur,Rajasthan,Female,52,Premium,2024-08-29
+411,Customer 0411,Hyderabad,Telangana,Female,46,Regular,2023-10-14
+412,Customer 0412,Ahmedabad,Gujarat,Male,34,New,2024-10-10
+413,Customer 0413,Chennai,Tamil Nadu,Female,51,Regular,2023-08-19
+414,Customer 0414,Jaipur,Rajasthan,Male,34,Premium,2023-11-20
+415,Customer 0415,Delhi,Delhi,Male,33,Regular,2023-08-13
+416,Customer 0416,Mumbai,Maharashtra,Female,40,Regular,2023-03-08
+417,Customer 0417,Hyderabad,Telangana,Male,59,Regular,2023-09-30
+418,Customer 0418,Ahmedabad,Gujarat,Male,50,Regular,2024-06-12
+419,Customer 0419,Hyderabad,Telangana,Male,59,Premium,2024-10-11
+420,Customer 0420,Mumbai,Maharashtra,Male,60,New,2023-02-06
+421,Customer 0421,Ahmedabad,Gujarat,Female,22,Premium,2024-10-08
+422,Customer 0422,Jaipur,Rajasthan,Female,44,Premium,2023-01-27
+423,Customer 0423,Jaipur,Rajasthan,Male,21,Premium,2023-01-19
+424,Customer 0424,Pune,Maharashtra,Male,28,Regular,2023-12-14
+425,Customer 0425,Bengaluru,Karnataka,Female,42,Regular,2024-07-04
+426,Customer 0426,Jaipur,Rajasthan,Male,60,Premium,2023-09-19
+427,Customer 0427,Mumbai,Maharashtra,Female,46,New,2023-04-23
+428,Customer 0428,Pune,Maharashtra,Female,27,New,2024-01-11
+429,Customer 0429,Mumbai,Maharashtra,Male,52,Regular,2024-08-21
+430,Customer 0430,Jaipur,Rajasthan,Male,59,Regular,2024-09-06
+431,Customer 0431,Mumbai,Maharashtra,Female,34,Regular,2024-07-21
+432,Customer 0432,Pune,Maharashtra,Male,45,Premium,2024-11-18
+433,Customer 0433,Jaipur,Rajasthan,Female,58,Regular,2023-09-16
+434,Customer 0434,Pune,Maharashtra,Female,55,New,2024-07-10
+435,Customer 0435,Mumbai,Maharashtra,Female,48,New,2023-08-01
+436,Customer 0436,Mumbai,Maharashtra,Female,58,Regular,2023-12-31
+437,Customer 0437,Bengaluru,Karnataka,Male,42,Premium,2023-04-25
+438,Customer 0438,Mumbai,Maharashtra,Female,51,Regular,2024-03-09
+439,Customer 0439,Hyderabad,Telangana,Female,59,Regular,2024-01-01
+440,Customer 0440,Bengaluru,Karnataka,Female,42,Regular,2023-05-12
+441,Customer 0441,Pune,Maharashtra,Female,40,Regular,2024-10-25
+442,Customer 0442,Pune,Maharashtra,Male,35,Regular,2024-11-13
+443,Customer 0443,Hyderabad,Telangana,Male,60,Premium,2024-09-01
+444,Customer 0444,Delhi,Delhi,Female,23,Regular,2023-10-29
+445,Customer 0445,Pune,Maharashtra,Male,33,New,2024-11-26
+446,Customer 0446,Chennai,Tamil Nadu,Female,26,Regular,2024-05-09
+447,Customer 0447,Hyderabad,Telangana,Male,34,New,2023-02-01
+448,Customer 0448,Ahmedabad,Gujarat,Male,57,Regular,2023-03-24
+449,Customer 0449,Mumbai,Maharashtra,Male,58,Regular,2023-04-20
+450,Customer 0450,Mumbai,Maharashtra,Male,55,Regular,2024-02-02
+451,Customer 0451,Ahmedabad,Gujarat,Female,60,New,2023-02-14
+452,Customer 0452,Delhi,Delhi,Female,52,Regular,2023-05-13
+453,Customer 0453,Pune,Maharashtra,Male,26,New,2023-03-08
+454,Customer 0454,Pune,Maharashtra,Male,41,New,2024-08-04
+455,Customer 0455,Hyderabad,Telangana,Male,33,Regular,2024-10-22
+456,Customer 0456,Jaipur,Rajasthan,Male,30,Regular,2024-01-17
+457,Customer 0457,Jaipur,Rajasthan,Male,27,Premium,2024-11-11
+458,Customer 0458,Ahmedabad,Gujarat,Female,37,Regular,2023-11-16
+459,Customer 0459,Delhi,Delhi,Female,26,Regular,2023-10-02
+460,Customer 0460,Chennai,Tamil Nadu,Female,42,Regular,2024-06-29
+461,Customer 0461,Pune,Maharashtra,Male,53,Regular,2024-03-04
+462,Customer 0462,Delhi,Delhi,Female,54,New,2023-05-25
+463,Customer 0463,Ahmedabad,Gujarat,Female,34,New,2023-12-28
+464,Customer 0464,Ahmedabad,Gujarat,Male,19,Regular,2023-06-15
+465,Customer 0465,Delhi,Delhi,Female,58,Regular,2023-02-14
+466,Customer 0466,Pune,Maharashtra,Male,33,Regular,2024-09-30
+467,Customer 0467,Chennai,Tamil Nadu,Male,52,New,2023-05-22
+468,Customer 0468,Ahmedabad,Gujarat,Male,46,New,2024-08-27
+469,Customer 0469,Pune,Maharashtra,Female,22,Regular,2023-03-05
+470,Customer 0470,Bengaluru,Karnataka,Female,44,Regular,2024-10-23
+471,Customer 0471,Delhi,Delhi,Male,23,Regular,2024-01-14
+472,Customer 0472,Hyderabad,Telangana,Female,25,Premium,2024-04-02
+473,Customer 0473,Pune,Maharashtra,Female,52,Premium,2023-06-10
+474,Customer 0474,Jaipur,Rajasthan,Female,48,Regular,2024-10-17
+475,Customer 0475,Ahmedabad,Gujarat,Female,43,Regular,2023-12-15
+476,Customer 0476,Mumbai,Maharashtra,Male,58,New,2023-11-02
+477,Customer 0477,Mumbai,Maharashtra,Female,40,Regular,2023-12-01
+478,Customer 0478,Jaipur,Rajasthan,Female,49,Regular,2024-02-20
+479,Customer 0479,Chennai,Tamil Nadu,Male,44,New,2023-02-05
+480,Customer 0480,Mumbai,Maharashtra,Female,39,Regular,2024-09-19
+481,Customer 0481,Chennai,Tamil Nadu,Female,52,Premium,2024-07-29
+482,Customer 0482,Chennai,Tamil Nadu,Male,56,Premium,2023-10-27
+483,Customer 0483,Pune,Maharashtra,Male,51,Regular,2024-03-17
+484,Customer 0484,Bengaluru,Karnataka,Male,51,New,2024-04-15
+485,Customer 0485,Chennai,Tamil Nadu,Female,43,New,2023-10-25
+486,Customer 0486,Delhi,Delhi,Male,19,Regular,2024-05-30
+487,Customer 0487,Hyderabad,Telangana,Female,43,Regular,2024-06-05
+488,Customer 0488,Bengaluru,Karnataka,Female,34,Premium,2024-03-14
+489,Customer 0489,Pune,Maharashtra,Male,49,Regular,2023-07-10
+490,Customer 0490,Mumbai,Maharashtra,Male,52,Regular,2023-04-19
+491,Customer 0491,Bengaluru,Karnataka,Female,32,New,2024-01-06
+492,Customer 0492,Chennai,Tamil Nadu,Male,25,Regular,2024-05-10
+493,Customer 0493,Ahmedabad,Gujarat,Female,51,Regular,2023-12-01
+494,Customer 0494,Bengaluru,Karnataka,Female,28,Regular,2023-08-04
+495,Customer 0495,Chennai,Tamil Nadu,Male,53,Regular,2024-05-08
+496,Customer 0496,Bengaluru,Karnataka,Female,28,Premium,2024-07-01
+497,Customer 0497,Mumbai,Maharashtra,Male,26,New,2023-11-10
+498,Customer 0498,Delhi,Delhi,Female,32,Regular,2023-09-10
+499,Customer 0499,Pune,Maharashtra,Female,32,Regular,2023-10-02
+500,Customer 0500,Jaipur,Rajasthan,Male,25,Regular,2023-08-08
+501,Customer 0501,Delhi,Delhi,Female,18,Regular,2023-11-04
+502,Customer 0502,Ahmedabad,Gujarat,Female,56,New,2023-06-15
+503,Customer 0503,Mumbai,Maharashtra,Male,33,Premium,2023-12-15
+504,Customer 0504,Mumbai,Maharashtra,Male,44,Premium,2024-11-30
+505,Customer 0505,Bengaluru,Karnataka,Male,53,New,2024-09-28
+506,Customer 0506,Delhi,Delhi,Female,50,Regular,2023-02-26
+507,Customer 0507,Hyderabad,Telangana,Female,38,Regular,2023-12-13
+508,Customer 0508,Bengaluru,Karnataka,Male,50,New,2024-01-22
+509,Customer 0509,Jaipur,Rajasthan,Female,48,New,2023-06-07
+510,Customer 0510,Mumbai,Maharashtra,Male,51,New,2024-11-27
+511,Customer 0511,Mumbai,Maharashtra,Male,24,Regular,2023-08-09
+512,Customer 0512,Chennai,Tamil Nadu,Female,53,New,2024-02-29
+513,Customer 0513,Bengaluru,Karnataka,Female,60,Regular,2024-01-25
+514,Customer 0514,Pune,Maharashtra,Female,27,Regular,2023-05-17
+515,Customer 0515,Chennai,Tamil Nadu,Male,50,New,2023-10-10
+516,Customer 0516,Mumbai,Maharashtra,Male,46,Regular,2023-05-15
+517,Customer 0517,Pune,Maharashtra,Male,60,New,2023-07-05
+518,Customer 0518,Ahmedabad,Gujarat,Female,30,New,2024-04-19
+519,Customer 0519,Bengaluru,Karnataka,Female,59,New,2023-07-13
+520,Customer 0520,Hyderabad,Telangana,Female,18,Regular,2023-10-28
+521,Customer 0521,Chennai,Tamil Nadu,Female,51,New,2024-06-27
+522,Customer 0522,Hyderabad,Telangana,Female,49,Regular,2024-08-07
+523,Customer 0523,Chennai,Tamil Nadu,Female,42,New,2024-02-04
+524,Customer 0524,Jaipur,Rajasthan,Female,26,Regular,2023-05-26
+525,Customer 0525,Chennai,Tamil Nadu,Male,51,Regular,2023-03-04
+526,Customer 0526,Delhi,Delhi,Male,24,Regular,2023-09-18
+527,Customer 0527,Pune,Maharashtra,Female,42,Regular,2023-10-15
+528,Customer 0528,Chennai,Tamil Nadu,Male,40,Premium,2024-03-25
+529,Customer 0529,Pune,Maharashtra,Male,25,Regular,2023-10-16
+530,Customer 0530,Pune,Maharashtra,Male,21,Premium,2023-06-22
+531,Customer 0531,Mumbai,Maharashtra,Male,59,Regular,2023-03-10
+532,Customer 0532,Pune,Maharashtra,Female,25,Regular,2023-05-10
+533,Customer 0533,Pune,Maharashtra,Female,26,New,2024-07-11
+534,Customer 0534,Hyderabad,Telangana,Male,45,Regular,2023-07-06
+535,Customer 0535,Mumbai,Maharashtra,Female,29,New,2023-04-05
+536,Customer 0536,Hyderabad,Telangana,Female,57,New,2023-06-07
+537,Customer 0537,Chennai,Tamil Nadu,Female,29,Regular,2023-01-25
+538,Customer 0538,Ahmedabad,Gujarat,Male,36,Regular,2024-07-02
+539,Customer 0539,Bengaluru,Karnataka,Male,44,New,2024-08-18
+540,Customer 0540,Mumbai,Maharashtra,Female,40,New,2023-02-05
+541,Customer 0541,Hyderabad,Telangana,Female,22,New,2024-03-09
+542,Customer 0542,Hyderabad,Telangana,Female,23,New,2024-06-30
+543,Customer 0543,Mumbai,Maharashtra,Male,59,New,2023-11-05
+544,Customer 0544,Pune,Maharashtra,Male,60,New,2024-06-05
+545,Customer 0545,Pune,Maharashtra,Male,44,Regular,2023-07-21
+546,Customer 0546,Jaipur,Rajasthan,Female,31,Regular,2023-12-19
+547,Customer 0547,Hyderabad,Telangana,Male,54,New,2023-10-04
+548,Customer 0548,Jaipur,Rajasthan,Male,52,Premium,2023-06-22
+549,Customer 0549,Delhi,Delhi,Male,28,Regular,2024-01-02
+550,Customer 0550,Delhi,Delhi,Male,37,Premium,2024-11-03
+551,Customer 0551,Ahmedabad,Gujarat,Male,24,Regular,2024-11-19
+552,Customer 0552,Delhi,Delhi,Male,46,New,2023-11-28
+553,Customer 0553,Pune,Maharashtra,Female,43,New,2023-10-16
+554,Customer 0554,Mumbai,Maharashtra,Female,40,Regular,2024-07-05
+555,Customer 0555,Hyderabad,Telangana,Male,38,Regular,2024-09-10
+556,Customer 0556,Pune,Maharashtra,Male,26,Premium,2023-08-24
+557,Customer 0557,Delhi,Delhi,Male,58,Regular,2024-08-03
+558,Customer 0558,Bengaluru,Karnataka,Female,57,Premium,2024-05-13
+559,Customer 0559,Hyderabad,Telangana,Female,38,Regular,2023-02-08
+560,Customer 0560,Ahmedabad,Gujarat,Male,50,Regular,2023-01-22
+561,Customer 0561,Bengaluru,Karnataka,Male,55,Premium,2023-02-05
+562,Customer 0562,Hyderabad,Telangana,Female,40,Premium,2024-08-29
+563,Customer 0563,Chennai,Tamil Nadu,Male,30,Regular,2023-06-01
+564,Customer 0564,Bengaluru,Karnataka,Male,52,Regular,2023-06-21
+565,Customer 0565,Bengaluru,Karnataka,Female,32,Premium,2024-11-01
+566,Customer 0566,Mumbai,Maharashtra,Male,33,Regular,2024-06-04
+567,Customer 0567,Mumbai,Maharashtra,Female,23,Premium,2023-11-11
+568,Customer 0568,Delhi,Delhi,Female,18,New,2024-09-13
+569,Customer 0569,Mumbai,Maharashtra,Female,59,Regular,2024-02-10
+570,Customer 0570,Delhi,Delhi,Male,25,New,2024-09-24
+571,Customer 0571,Ahmedabad,Gujarat,Female,53,Regular,2023-04-29
+572,Customer 0572,Pune,Maharashtra,Female,26,Regular,2023-03-26
+573,Customer 0573,Mumbai,Maharashtra,Male,21,Regular,2023-02-21
+574,Customer 0574,Hyderabad,Telangana,Male,49,New,2024-02-11
+575,Customer 0575,Mumbai,Maharashtra,Male,35,Premium,2024-09-09
+576,Customer 0576,Bengaluru,Karnataka,Male,58,Regular,2024-05-13
+577,Customer 0577,Chennai,Tamil Nadu,Female,25,Regular,2023-11-24
+578,Customer 0578,Bengaluru,Karnataka,Male,51,Regular,2023-07-02
+579,Customer 0579,Ahmedabad,Gujarat,Female,52,Regular,2024-08-12
+580,Customer 0580,Jaipur,Rajasthan,Male,45,Regular,2024-08-22
+581,Customer 0581,Jaipur,Rajasthan,Male,26,Regular,2023-08-04
+582,Customer 0582,Bengaluru,Karnataka,Male,45,Regular,2024-09-28
+583,Customer 0583,Jaipur,Rajasthan,Male,28,Premium,2023-07-22
+584,Customer 0584,Delhi,Delhi,Male,37,Premium,2024-03-03
+585,Customer 0585,Jaipur,Rajasthan,Female,32,Premium,2024-04-30
+586,Customer 0586,Hyderabad,Telangana,Male,44,Regular,2023-02-21
+587,Customer 0587,Mumbai,Maharashtra,Female,36,Regular,2023-03-02
+588,Customer 0588,Delhi,Delhi,Female,53,Regular,2024-06-04
+589,Customer 0589,Ahmedabad,Gujarat,Male,37,New,2024-01-18
+590,Customer 0590,Jaipur,Rajasthan,Female,41,Premium,2023-12-16
+591,Customer 0591,Chennai,Tamil Nadu,Male,57,Regular,2023-12-11
+592,Customer 0592,Chennai,Tamil Nadu,Male,60,Regular,2024-05-31
+593,Customer 0593,Bengaluru,Karnataka,Male,46,New,2023-12-04
+594,Customer 0594,Delhi,Delhi,Female,41,New,2023-11-24
+595,Customer 0595,Hyderabad,Telangana,Female,43,Regular,2023-05-07
+596,Customer 0596,Pune,Maharashtra,Female,43,Regular,2023-01-01
+597,Customer 0597,Delhi,Delhi,Male,41,Regular,2024-05-28
+598,Customer 0598,Pune,Maharashtra,Male,59,New,2023-04-18
+599,Customer 0599,Jaipur,Rajasthan,Female,35,Regular,2024-03-14
+600,Customer 0600,Bengaluru,Karnataka,Male,31,New,2023-10-16
+601,Customer 0601,Pune,Maharashtra,Female,28,Regular,2024-09-26
+602,Customer 0602,Pune,Maharashtra,Male,39,New,2024-08-17
+603,Customer 0603,Ahmedabad,Gujarat,Female,49,Regular,2023-07-20
+604,Customer 0604,Chennai,Tamil Nadu,Female,45,New,2024-02-12
+605,Customer 0605,Mumbai,Maharashtra,Male,22,Premium,2024-01-04
+606,Customer 0606,Chennai,Tamil Nadu,Male,35,Regular,2024-10-15
+607,Customer 0607,Bengaluru,Karnataka,Male,46,Regular,2024-08-05
+608,Customer 0608,Jaipur,Rajasthan,Female,28,New,2024-11-20
+609,Customer 0609,Jaipur,Rajasthan,Male,43,Regular,2024-07-12
+610,Customer 0610,Mumbai,Maharashtra,Female,45,Premium,2024-01-19
+611,Customer 0611,Pune,Maharashtra,Male,42,Regular,2024-03-21
+612,Customer 0612,Chennai,Tamil Nadu,Male,52,Regular,2023-08-22
+613,Customer 0613,Hyderabad,Telangana,Female,36,New,2023-05-13
+614,Customer 0614,Jaipur,Rajasthan,Female,20,New,2023-06-09
+615,Customer 0615,Jaipur,Rajasthan,Male,25,Regular,2023-01-15
+616,Customer 0616,Mumbai,Maharashtra,Female,28,Regular,2024-04-04
+617,Customer 0617,Chennai,Tamil Nadu,Female,18,Premium,2023-02-08
+618,Customer 0618,Ahmedabad,Gujarat,Female,18,Regular,2024-08-17
+619,Customer 0619,Hyderabad,Telangana,Male,27,Regular,2023-11-08
+620,Customer 0620,Bengaluru,Karnataka,Female,37,New,2024-07-15
+621,Customer 0621,Pune,Maharashtra,Female,41,New,2023-05-06
+622,Customer 0622,Delhi,Delhi,Male,47,Regular,2023-04-16
+623,Customer 0623,Ahmedabad,Gujarat,Male,24,Premium,2024-05-22
+624,Customer 0624,Jaipur,Rajasthan,Male,55,Regular,2023-12-12
+625,Customer 0625,Jaipur,Rajasthan,Female,51,Regular,2023-09-09
+626,Customer 0626,Chennai,Tamil Nadu,Female,22,Premium,2023-09-04
+627,Customer 0627,Delhi,Delhi,Female,31,Premium,2023-11-04
+628,Customer 0628,Pune,Maharashtra,Male,45,New,2024-06-27
+629,Customer 0629,Pune,Maharashtra,Male,19,Regular,2023-03-13
+630,Customer 0630,Hyderabad,Telangana,Male,47,Regular,2023-06-21
+631,Customer 0631,Ahmedabad,Gujarat,Female,42,Regular,2023-11-15
+632,Customer 0632,Mumbai,Maharashtra,Female,24,New,2024-07-31
+633,Customer 0633,Bengaluru,Karnataka,Female,44,Regular,2024-10-12
+634,Customer 0634,Delhi,Delhi,Male,40,Regular,2024-10-28
+635,Customer 0635,Ahmedabad,Gujarat,Male,48,New,2024-11-10
+636,Customer 0636,Pune,Maharashtra,Male,26,Regular,2024-01-21
+637,Customer 0637,Mumbai,Maharashtra,Male,20,Premium,2024-03-05
+638,Customer 0638,Bengaluru,Karnataka,Female,45,Regular,2024-02-05
+639,Customer 0639,Chennai,Tamil Nadu,Male,48,Premium,2023-02-22
+640,Customer 0640,Pune,Maharashtra,Male,40,Regular,2023-11-27
+641,Customer 0641,Hyderabad,Telangana,Female,57,Premium,2024-11-09
+642,Customer 0642,Mumbai,Maharashtra,Female,59,Regular,2023-05-03
+643,Customer 0643,Chennai,Tamil Nadu,Female,43,Premium,2024-10-21
+644,Customer 0644,Mumbai,Maharashtra,Female,58,Regular,2024-08-24
+645,Customer 0645,Pune,Maharashtra,Male,51,Premium,2023-06-19
+646,Customer 0646,Bengaluru,Karnataka,Male,23,Premium,2023-06-30
+647,Customer 0647,Chennai,Tamil Nadu,Male,41,Regular,2023-04-16
+648,Customer 0648,Chennai,Tamil Nadu,Male,54,Regular,2023-08-26
+649,Customer 0649,Bengaluru,Karnataka,Female,50,Regular,2024-06-11
+650,Customer 0650,Hyderabad,Telangana,Female,19,Regular,2024-08-14
+651,Customer 0651,Delhi,Delhi,Male,19,New,2023-11-09
+652,Customer 0652,Delhi,Delhi,Male,26,New,2023-03-23
+653,Customer 0653,Chennai,Tamil Nadu,Female,30,Regular,2023-04-10
+654,Customer 0654,Pune,Maharashtra,Male,23,Regular,2023-02-03
+655,Customer 0655,Bengaluru,Karnataka,Female,27,Regular,2023-11-05
+656,Customer 0656,Hyderabad,Telangana,Male,29,Regular,2023-07-15
+657,Customer 0657,Chennai,Tamil Nadu,Male,31,Premium,2023-09-19
+658,Customer 0658,Ahmedabad,Gujarat,Female,35,Regular,2023-01-10
+659,Customer 0659,Delhi,Delhi,Female,31,New,2023-10-03
+660,Customer 0660,Mumbai,Maharashtra,Female,54,Premium,2024-01-07
+661,Customer 0661,Pune,Maharashtra,Female,45,Regular,2023-12-27
+662,Customer 0662,Ahmedabad,Gujarat,Female,49,New,2023-03-12
+663,Customer 0663,Ahmedabad,Gujarat,Male,31,Premium,2023-01-16
+664,Customer 0664,Pune,Maharashtra,Male,56,New,2023-07-19
+665,Customer 0665,Hyderabad,Telangana,Male,29,New,2024-10-12
+666,Customer 0666,Chennai,Tamil Nadu,Female,33,Regular,2023-11-08
+667,Customer 0667,Hyderabad,Telangana,Female,52,New,2023-08-24
+668,Customer 0668,Pune,Maharashtra,Female,21,New,2023-11-13
+669,Customer 0669,Hyderabad,Telangana,Female,18,New,2023-12-02
+670,Customer 0670,Delhi,Delhi,Female,18,Regular,2023-04-02
+671,Customer 0671,Chennai,Tamil Nadu,Male,60,Regular,2023-07-06
+672,Customer 0672,Mumbai,Maharashtra,Female,41,New,2023-10-24
+673,Customer 0673,Chennai,Tamil Nadu,Male,60,Regular,2024-11-10
+674,Customer 0674,Jaipur,Rajasthan,Male,49,Regular,2024-08-24
+675,Customer 0675,Pune,Maharashtra,Female,35,Regular,2024-08-21
+676,Customer 0676,Delhi,Delhi,Male,57,Regular,2024-11-14
+677,Customer 0677,Chennai,Tamil Nadu,Female,26,Regular,2023-01-22
+678,Customer 0678,Hyderabad,Telangana,Female,48,Regular,2024-04-21
+679,Customer 0679,Hyderabad,Telangana,Male,34,Regular,2023-07-04
+680,Customer 0680,Bengaluru,Karnataka,Female,31,Regular,2024-05-16
+681,Customer 0681,Chennai,Tamil Nadu,Female,22,Premium,2024-08-19
+682,Customer 0682,Delhi,Delhi,Female,19,Regular,2024-09-22
+683,Customer 0683,Chennai,Tamil Nadu,Female,42,Regular,2023-12-13
+684,Customer 0684,Jaipur,Rajasthan,Female,47,Regular,2024-06-06
+685,Customer 0685,Delhi,Delhi,Male,56,Premium,2024-10-17
+686,Customer 0686,Pune,Maharashtra,Male,35,New,2024-05-14
+687,Customer 0687,Bengaluru,Karnataka,Female,40,Regular,2023-04-24
+688,Customer 0688,Ahmedabad,Gujarat,Male,51,Premium,2023-05-05
+689,Customer 0689,Delhi,Delhi,Female,21,Regular,2024-10-11
+690,Customer 0690,Delhi,Delhi,Female,58,Regular,2023-03-17
+691,Customer 0691,Delhi,Delhi,Female,53,Regular,2023-01-23
+692,Customer 0692,Delhi,Delhi,Female,57,Regular,2023-09-23
+693,Customer 0693,Jaipur,Rajasthan,Female,32,Regular,2023-08-18
+694,Customer 0694,Hyderabad,Telangana,Female,27,New,2023-05-22
+695,Customer 0695,Hyderabad,Telangana,Male,33,Regular,2024-10-11
+696,Customer 0696,Ahmedabad,Gujarat,Male,58,New,2023-08-09
+697,Customer 0697,Mumbai,Maharashtra,Male,49,New,2024-08-13
+698,Customer 0698,Pune,Maharashtra,Female,23,New,2024-06-20
+699,Customer 0699,Ahmedabad,Gujarat,Female,20,Regular,2024-10-12
+700,Customer 0700,Jaipur,Rajasthan,Male,37,Regular,2024-06-23
+701,Customer 0701,Delhi,Delhi,Male,23,New,2023-01-24
+702,Customer 0702,Chennai,Tamil Nadu,Male,52,New,2024-02-26
+703,Customer 0703,Delhi,Delhi,Female,50,Regular,2023-07-13
+704,Customer 0704,Ahmedabad,Gujarat,Female,46,Regular,2023-11-10
+705,Customer 0705,Jaipur,Rajasthan,Female,54,New,2023-10-25
+706,Customer 0706,Pune,Maharashtra,Female,55,Regular,2024-09-17
+707,Customer 0707,Ahmedabad,Gujarat,Female,49,Regular,2023-12-18
+708,Customer 0708,Bengaluru,Karnataka,Female,34,Regular,2023-12-18
+709,Customer 0709,Ahmedabad,Gujarat,Female,44,Regular,2024-02-01
+710,Customer 0710,Bengaluru,Karnataka,Male,59,New,2023-06-29
+711,Customer 0711,Mumbai,Maharashtra,Male,39,New,2024-11-08
+712,Customer 0712,Pune,Maharashtra,Female,57,Regular,2024-01-04
+713,Customer 0713,Pune,Maharashtra,Male,31,Regular,2024-02-13
+714,Customer 0714,Pune,Maharashtra,Male,58,Premium,2023-03-22
+715,Customer 0715,Bengaluru,Karnataka,Male,29,Premium,2023-02-11
+716,Customer 0716,Pune,Maharashtra,Male,18,Regular,2023-02-17
+717,Customer 0717,Delhi,Delhi,Female,21,Regular,2024-04-09
+718,Customer 0718,Bengaluru,Karnataka,Male,29,Regular,2024-09-18
+719,Customer 0719,Delhi,Delhi,Female,23,Premium,2024-02-16
+720,Customer 0720,Bengaluru,Karnataka,Female,38,Regular,2023-04-20
+721,Customer 0721,Chennai,Tamil Nadu,Male,50,New,2023-11-15
+722,Customer 0722,Delhi,Delhi,Female,51,Regular,2024-10-07
+723,Customer 0723,Jaipur,Rajasthan,Female,43,New,2024-10-12
+724,Customer 0724,Delhi,Delhi,Female,32,Regular,2023-09-06
+725,Customer 0725,Chennai,Tamil Nadu,Female,31,New,2023-05-14
+726,Customer 0726,Ahmedabad,Gujarat,Female,38,Regular,2024-05-08
+727,Customer 0727,Hyderabad,Telangana,Female,23,Regular,2024-04-02
+728,Customer 0728,Hyderabad,Telangana,Male,37,New,2023-03-07
+729,Customer 0729,Jaipur,Rajasthan,Male,35,Regular,2024-09-05
+730,Customer 0730,Ahmedabad,Gujarat,Female,58,Regular,2023-09-15
+731,Customer 0731,Bengaluru,Karnataka,Female,53,Regular,2023-02-12
+732,Customer 0732,Hyderabad,Telangana,Female,46,Regular,2023-09-28
+733,Customer 0733,Chennai,Tamil Nadu,Female,31,Regular,2024-03-14
+734,Customer 0734,Pune,Maharashtra,Female,47,New,2024-01-09
+735,Customer 0735,Mumbai,Maharashtra,Female,30,New,2024-02-16
+736,Customer 0736,Delhi,Delhi,Male,23,New,2024-09-28
+737,Customer 0737,Delhi,Delhi,Female,48,Premium,2023-10-28
+738,Customer 0738,Hyderabad,Telangana,Male,52,Regular,2023-11-17
+739,Customer 0739,Bengaluru,Karnataka,Male,19,New,2023-03-30
+740,Customer 0740,Mumbai,Maharashtra,Male,21,New,2024-05-21
+741,Customer 0741,Hyderabad,Telangana,Male,57,New,2024-03-04
+742,Customer 0742,Hyderabad,Telangana,Male,40,Regular,2024-08-31
+743,Customer 0743,Mumbai,Maharashtra,Male,48,New,2023-06-01
+744,Customer 0744,Ahmedabad,Gujarat,Male,38,Regular,2023-10-22
+745,Customer 0745,Jaipur,Rajasthan,Female,48,Regular,2024-05-07
+746,Customer 0746,Chennai,Tamil Nadu,Female,39,New,2024-09-13
+747,Customer 0747,Mumbai,Maharashtra,Female,29,New,2023-07-24
+748,Customer 0748,Pune,Maharashtra,Male,43,Regular,2024-03-03
+749,Customer 0749,Hyderabad,Telangana,Female,47,Premium,2023-01-28
+750,Customer 0750,Hyderabad,Telangana,Female,56,Premium,2023-01-04
+751,Customer 0751,Jaipur,Rajasthan,Male,31,Regular,2024-06-13
+752,Customer 0752,Pune,Maharashtra,Female,55,Regular,2023-11-02
+753,Customer 0753,Ahmedabad,Gujarat,Male,42,Premium,2023-10-29
+754,Customer 0754,Chennai,Tamil Nadu,Male,44,Regular,2024-11-27
+755,Customer 0755,Bengaluru,Karnataka,Female,18,Regular,2023-05-07
+756,Customer 0756,Pune,Maharashtra,Female,29,New,2023-05-03
+757,Customer 0757,Ahmedabad,Gujarat,Female,44,Regular,2024-10-05
+758,Customer 0758,Jaipur,Rajasthan,Female,19,Regular,2023-10-10
+759,Customer 0759,Delhi,Delhi,Female,35,Regular,2024-11-21
+760,Customer 0760,Mumbai,Maharashtra,Female,23,Regular,2024-02-06
+761,Customer 0761,Ahmedabad,Gujarat,Male,24,New,2023-09-21
+762,Customer 0762,Delhi,Delhi,Female,49,Premium,2023-10-27
+763,Customer 0763,Pune,Maharashtra,Male,53,Premium,2023-09-16
+764,Customer 0764,Chennai,Tamil Nadu,Female,31,Regular,2023-04-30
+765,Customer 0765,Hyderabad,Telangana,Male,58,Premium,2023-07-21
+766,Customer 0766,Mumbai,Maharashtra,Female,60,New,2024-08-26
+767,Customer 0767,Mumbai,Maharashtra,Female,30,Regular,2023-01-17
+768,Customer 0768,Hyderabad,Telangana,Male,49,Regular,2023-06-14
+769,Customer 0769,Ahmedabad,Gujarat,Female,30,Regular,2024-07-10
+770,Customer 0770,Mumbai,Maharashtra,Male,56,Regular,2024-11-23
+771,Customer 0771,Hyderabad,Telangana,Male,58,Regular,2023-02-06
+772,Customer 0772,Mumbai,Maharashtra,Male,22,Premium,2024-04-10
+773,Customer 0773,Ahmedabad,Gujarat,Female,53,Regular,2023-10-21
+774,Customer 0774,Delhi,Delhi,Male,29,Regular,2023-11-20
+775,Customer 0775,Chennai,Tamil Nadu,Female,50,Regular,2023-06-25
+776,Customer 0776,Mumbai,Maharashtra,Female,52,Premium,2024-09-02
+777,Customer 0777,Hyderabad,Telangana,Female,37,New,2024-04-30
+778,Customer 0778,Mumbai,Maharashtra,Female,36,Regular,2023-04-16
+779,Customer 0779,Mumbai,Maharashtra,Female,30,New,2024-06-17
+780,Customer 0780,Delhi,Delhi,Female,32,Regular,2024-06-07
+781,Customer 0781,Ahmedabad,Gujarat,Male,32,Regular,2024-06-13
+782,Customer 0782,Hyderabad,Telangana,Female,31,New,2024-02-21
+783,Customer 0783,Jaipur,Rajasthan,Female,35,Regular,2023-05-13
+784,Customer 0784,Bengaluru,Karnataka,Male,44,New,2024-02-22
+785,Customer 0785,Chennai,Tamil Nadu,Male,38,New,2024-09-16
+786,Customer 0786,Pune,Maharashtra,Female,40,Regular,2024-01-25
+787,Customer 0787,Ahmedabad,Gujarat,Female,40,Premium,2024-10-14
+788,Customer 0788,Jaipur,Rajasthan,Male,39,Regular,2023-10-19
+789,Customer 0789,Jaipur,Rajasthan,Female,32,Regular,2023-03-17
+790,Customer 0790,Jaipur,Rajasthan,Male,23,New,2023-02-17
+791,Customer 0791,Ahmedabad,Gujarat,Female,22,New,2023-05-19
+792,Customer 0792,Ahmedabad,Gujarat,Female,24,Premium,2024-09-22
+793,Customer 0793,Mumbai,Maharashtra,Female,20,Premium,2024-04-29
+794,Customer 0794,Delhi,Delhi,Male,20,Premium,2024-08-02
+795,Customer 0795,Jaipur,Rajasthan,Male,38,Premium,2023-08-14
+796,Customer 0796,Pune,Maharashtra,Male,20,Premium,2024-02-16
+797,Customer 0797,Bengaluru,Karnataka,Female,46,New,2024-06-13
+798,Customer 0798,Bengaluru,Karnataka,Female,18,Regular,2023-05-22
+799,Customer 0799,Delhi,Delhi,Female,54,Regular,2024-02-05
+800,Customer 0800,Bengaluru,Karnataka,Female,54,Premium,2024-02-13
