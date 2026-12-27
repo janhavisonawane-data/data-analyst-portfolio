@@ -1,0 +1,12 @@
+device,traffic_source,sessions,conversion_pct
+Desktop,Email,504,25.0
+Mobile,Email,973,18.91
+Desktop,Organic,1365,17.8
+Desktop,Paid Search,1097,17.14
+Desktop,Direct,637,17.11
+Desktop,Social,897,14.49
+Mobile,Paid Search,2359,11.95
+Tablet,Organic,352,11.65
+Mobile,Organic,2731,11.13
+Mobile,Direct,1430,10.91
+Mobile,Social,1832,9.99

@@ -1,0 +1,5 @@
+event_name,sessions,prev_sessions,step_conversion_pct,dropped_sessions
+view_product,15000,,,
+add_to_cart,5313,15000.0,35.42,9687.0
+begin_checkout,2967,5313.0,55.84,2346.0
+purchase,2031,2967.0,68.45,936.0
