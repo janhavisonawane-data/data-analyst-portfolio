@@ -1,0 +1,6 @@
+Engine: NumPy logistic regression
+Accuracy: 0.765
+Precision: 0.226
+Recall: 0.667
+ROC-AUC: 0.785
+Confusion matrix [[TN,FP],[FN,TP]]: [[141,41],[6,12]]
