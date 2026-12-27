@@ -1,0 +1,12 @@
+2026-12-27 11:42:32,470 INFO Generated raw rows=3025
+2026-12-27 11:42:32,479 INFO Clean rows=3000 churn_rate=0.0747
+2026-12-27 11:42:32,521 INFO Model trained 800 epochs
+2026-12-27 11:42:32,527 INFO Done metrics={'rows_raw': 3025, 'rows_clean': 3000, 'churn_rate_pct': 7.47, 'accuracy': 0.918, 'precision': 1.0, 'recall': 0.02, 'roc_auc': 0.257, 'confusion_matrix': [[550, 0], [49, 1]], 'test_rows': 600, 'high_risk_customers': 0}
+2026-12-27 11:42:35,373 INFO Generated raw rows=3025
+2026-12-27 11:42:35,383 INFO Clean rows=3000 churn_rate=0.0747
+2026-12-27 11:42:35,426 INFO Model trained 800 epochs
+2026-12-27 11:42:35,434 INFO Done metrics={'rows_raw': 3025, 'rows_clean': 3000, 'churn_rate_pct': 7.47, 'accuracy': 0.918, 'precision': 1.0, 'recall': 0.02, 'roc_auc': 0.743, 'confusion_matrix': [[550, 0], [49, 1]], 'test_rows': 600, 'high_risk_customers': 0}
+2026-12-27 11:42:38,097 INFO Generated raw rows=3025
+2026-12-27 11:42:38,106 INFO Clean rows=3000 churn_rate=0.0747
+2026-12-27 11:42:38,154 INFO Model trained 800 epochs
+2026-12-27 11:42:38,161 INFO Done metrics={'rows_raw': 3025, 'rows_clean': 3000, 'churn_rate_pct': 7.47, 'accuracy': 0.863, 'precision': 0.271, 'recall': 0.38, 'roc_auc': 0.743, 'confusion_matrix': [[499, 51], [31, 19]], 'test_rows': 600, 'high_risk_customers': 75}

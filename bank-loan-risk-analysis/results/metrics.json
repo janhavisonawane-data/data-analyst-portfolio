@@ -1,0 +1,14 @@
+{
+  "loans": 5000,
+  "disbursed": 2796724110.237893,
+  "default_rate": 11.799999999999999,
+  "credit_lt600": 30.303030303030305,
+  "credit_740plus": 5.734406438631791,
+  "high_risk_n": 191,
+  "high_risk_rate": 45.54973821989529,
+  "by_emp": {
+    "Business": 11.4,
+    "Salaried": 10.84,
+    "Self-Employed": 14.29
+  }
+}

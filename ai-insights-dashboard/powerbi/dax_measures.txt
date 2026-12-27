@@ -1,0 +1,6 @@
+Total Revenue = SUM(sales[revenue])
+Total Orders = SUM(sales[orders])
+AOV = DIVIDE([Total Revenue],[Total Orders])
+Profit Margin % = DIVIDE(SUM(sales[profit]),[Total Revenue])
+Return Rate % = AVERAGE(sales[return_rate])
+Revenue MoM % = VAR prev=CALCULATE([Total Revenue],DATEADD(sales[month],-1,MONTH)) RETURN DIVIDE([Total Revenue]-prev,prev)

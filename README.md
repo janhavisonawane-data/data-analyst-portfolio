@@ -14,6 +14,10 @@ Data Analyst skilled in **Power BI, SQL, Python, Advanced Excel and MIS reportin
 | 4 | [Food Delivery Orders EDA](python-food-delivery-eda/) | Python | 10,000 orders, ₹33.8 lakh revenue, ₹349 AOV, peak hour 20:00, delivery time vs rating correlation -0.362 |
 | 5 | [HR Attrition Analysis](hr-attrition-analysis/) | Python + Power BI | 1,800 employees, 19.78% attrition, overtime 28.2% vs 16.3%, model ROC-AUC 0.693, 8 DAX measures |
 | 6 | [Excel KPI Tracker](excel-kpi-tracker/) | Advanced Excel | 24 months × 4 categories, ₹11.22 crore revenue, SUMIFS target-vs-actual with status flags and charts |
+| 7 | [Sales Forecasting](sales-forecasting-python/) | Python | 1,096 days sales, holdout MAPE 6.02% vs 12.35% naive, 90-day forecast ₹1.83 crore |
+| 8 | [Bank Loan Risk Analysis](bank-loan-risk-analysis/) | SQL + Power BI | 5,000 loans, 11.80% default, high-risk segment 45.55% default, DAX risk KPIs |
+| 9 | [AI Insights Dashboard](ai-insights-dashboard/) | Python + Power BI | Auto-generated plain-English insights, ₹17.01 crore revenue, +17.8% YoY |
+| 10 | [ML Automation Pipeline](ml-automation-pipeline/) | Python | Single-command end-to-end churn pipeline: cleaning, features, training, prediction, report; ROC-AUC 0.743 |
 | + | [E-commerce Sales Analysis](sql-ecommerce-sales-analysis/) | SQL | Bonus: 6,000 orders, 15 business queries with CTEs/window functions, ₹4.75 crore revenue, 3.95% return rate |
 
 Each project folder contains its own README, data, source code/SQL, and results.
